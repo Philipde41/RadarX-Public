@@ -1,6 +1,3 @@
 # RadarX Test
-تالنتالنتالنتالنتالنتالنتالنتال
-سیبتگلصگلتگیبتن'dfjgw'e;gw'ergw'ergw'ekrg
-wegwergwerg
-wergwergwerg
-wergwergwerg
+This is a test update from auto_push script.
+
