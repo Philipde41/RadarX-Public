@@ -1,0 +1,23 @@
+scanner.py
+from datetime import datetime
+
+def scan_pairs(pairs):
+    """
+    Dummy scanner: pretend we check liquidity/orderflow and return a summary.
+    Replace with real logic later.
+    """
+    results = []
+    for p in pairs:
+        results.append({
+            "pair": p,
+            "signal": "neutral",
+            "note": "placeholder logic",
+            "ts": datetime.utcnow().isoformat()
+        })
+    return results
+
+if __name__ == "__main__":
+    sample = ["BTCUSDT", "ETHUSDT", "SOLUSDT"]
+    out = scan_pairs(sample)
+    for row in out:
+        print(row)

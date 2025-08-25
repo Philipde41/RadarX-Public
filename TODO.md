@@ -31,3 +31,7 @@ Dependencies are listed in [`requirements.txt`](./requirements.txt).
 
 ## License
 This project is private for now.
+- [ ] Replace placeholder logic in `src/scanner.py` with real order-flow checks
+- [ ] Add unit tests for scanner
+- [ ] Wire scanner output to daily RadarX report
+
